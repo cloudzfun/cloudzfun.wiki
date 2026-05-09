@@ -42,17 +42,17 @@ Interactive content should look inviting. Adding clean layouts, images, or custo
 
 If you’re looking for an easy and effective way to create interactive content, Cloudz.fun gives you all the tools you need in one place. With Cloudz.fun, you get:
 
-* Easy Quiz Creation: Build engaging quizzes quickly with a simple Quiz Builder
+* **Easy Quiz Creation:** Build engaging quizzes quickly with a simple Quiz Builder
 
-* Online Access: Use the Online Quiz Creator and Online Poll Creator directly from your browser
+* **Online Access:** Use the Online Quiz Creator and Online Poll Creator directly from your browser
 
-* Quick Poll Setup: Create interactive polls effortlessly with a powerful Poll Maker
+* **Quick Poll Setup:** Create interactive polls effortlessly with a powerful Poll Maker
 
-* Easy Sharing: Share quizzes and polls instantly across websites and social platforms
+* **Easy Sharing:** Share quizzes and polls instantly across websites and social platforms
 
-* User-Friendly Experience: Create content without coding or technical knowledge
+* **User-Friendly Experience:** Create content without coding or technical knowledge
 
-* Mobile-Friendly Design: Ensure your quizzes and polls work smoothly on any device
+* **Mobile-Friendly Design:** Ensure your quizzes and polls work smoothly on any device
 
 By combining engagement and audience insights, Cloudz.fun helps you create content that people enjoy while giving you useful data to improve your strategy. Interactive quizzes and polls are not just fun tools; they are an easy way to connect with your audience, understand their preferences, and create more meaningful digital experiences.
 
