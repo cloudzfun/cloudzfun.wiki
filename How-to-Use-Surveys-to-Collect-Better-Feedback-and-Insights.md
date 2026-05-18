@@ -43,7 +43,7 @@ User-centric design requires constant iteration. A [**Product Feedback Survey**]
 
 A comprehensive [**Customer Feedback Survey**](https://cloudz.fun/customer-feedback-survey) looks at the entire lifecycle of a consumer, from their first impression to ongoing customer support. Regular touchpoints help identify recurring pain points, optimize service delivery, and build long-term trust.
 
-### **Tips for Creating More Effective Surveys**
+## **Tips for Creating More Effective Surveys**
 
 The easier a survey is to take, the better your data will be. A great [**Survey Builder**](https://cloudz.fun/survey-builder) balances look and feel with simplicity. To get the best results from your surveys, keep these simple rules in mind:
 
@@ -57,7 +57,7 @@ The easier a survey is to take, the better your data will be. A great [**Survey 
 
 * **Look for patterns:** Don't just look at one answer—look at all the data together to see the bigger picture.
 
-**Create Smarter Surveys with Cloudz.fun**
+## **Create Smarter Surveys with Cloudz.fun**
 
 Building helpful forms should never feel stressful. With [**Cloudz.fun**](https://cloudz.fun/), you get an all-in-one Survey Maker designed to create everything from quick customer rating forms to deep workplace satisfaction check-ins. Whether you need a fast Online Survey Creator for a one-time project or a powerful Survey Builder for ongoing feedback, Cloudz.fun gives you the tools to listen to your audience, learn from their answers, and grow with confidence.
 
